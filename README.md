@@ -11,6 +11,16 @@ It solves the underlying scheduling problem - who works on which day and covers 
 
 ---
 
+## Try it in 2 minutes
+
+1. **Dashboard** - the December 2026 roster: 99.6% of 1,673 required staffing slots covered and 0 rule violations. The few remaining gaps are intentional: the sample data contains leave clashes, so you can see how each conflict is explained with a suggested fix.
+2. **Roster views → Brand → GlowLeaf Skincare** - one brand, three processes, three different operating calendars.
+3. **Handle a change** - pick an employee, mark them unavailable, click **Apply change & show impact**, then **Re-plan with minimal changes** to see exactly which cells change.
+4. **Edit & validate** - change any cell and validate the impact before saving.
+5. **Setup data** - add or edit employees, brands, rules, assignments, leaves and holidays without touching code. **Reset everything to the sample dataset** restores the original data.
+
+---
+
 ## Features
 
 | Area | What it does |
